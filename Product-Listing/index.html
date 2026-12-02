@@ -1,0 +1,51 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Listing Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>ShopEasy</h1>
+        <p>Find your favourite products</p>
+    </header>
+
+    <main>
+        <section class="filters">
+            <h2>Filter Products</h2>
+
+            <label for="category">Category:</label>
+            <select id="category">
+                <option value="all">All Categories</option>
+                <option value="Electronics">Electronics</option>
+                <option value="Fashion">Fashion</option>
+                <option value="Accessories">Accessories</option>
+            </select>
+
+            <label for="maxPrice">Maximum Price:</label>
+            <input type="number" id="maxPrice" placeholder="Enter max price">
+
+            <label for="sort">Sort By:</label>
+            <select id="sort">
+                <option value="default">Default</option>
+                <option value="low">Price: Low to High</option>
+                <option value="high">Price: High to Low</option>
+                <option value="rating">Rating: High to Low</option>
+            </select>
+
+            <button id="resetBtn">Reset Filters</button>
+        </section>
+
+        <section class="products-section">
+            <h2>Our Products</h2>
+            <div id="productList" class="product-container"></div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

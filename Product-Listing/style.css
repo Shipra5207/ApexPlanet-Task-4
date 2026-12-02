@@ -1,0 +1,142 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f4f6fb;
+    color: #333;
+}
+
+header {
+    background: #171b3a;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+header h1 {
+    font-size: 35px;
+    color: #7c83fd;
+    margin-bottom: 10px;
+}
+
+main {
+    display: flex;
+    gap: 30px;
+    padding: 35px 6%;
+    align-items: flex-start;
+}
+
+.filters {
+    background: white;
+    padding: 25px;
+    width: 260px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+.filters h2 {
+    margin-bottom: 20px;
+    color: #292e70;
+}
+
+.filters label {
+    display: block;
+    margin: 15px 0 8px;
+    font-weight: bold;
+}
+
+.filters select,
+.filters input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+button {
+    background: #6672df;
+    color: white;
+    border: none;
+    padding: 11px 15px;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-top: 20px;
+    width: 100%;
+}
+
+button:hover {
+    background: #454db5;
+}
+
+.products-section {
+    flex: 1;
+}
+
+.products-section h2 {
+    color: #292e70;
+    margin-bottom: 20px;
+}
+
+.product-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.product-card {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.07);
+    transition: 0.3s;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+}
+
+.product-card h3 {
+    color: #454db5;
+    margin-bottom: 12px;
+}
+
+.product-card p {
+    margin: 8px 0;
+}
+
+.product-card .price {
+    font-size: 20px;
+    font-weight: bold;
+    color: #222;
+}
+
+.no-products {
+    grid-column: 1 / -1;
+    text-align: center;
+    padding: 30px;
+}
+
+@media (max-width: 1000px) {
+    .product-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 650px) {
+    main {
+        flex-direction: column;
+    }
+
+    .filters {
+        width: 100%;
+    }
+
+    .product-container {
+        grid-template-columns: 1fr;
+    }
+}
